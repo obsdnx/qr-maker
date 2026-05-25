@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — QR Maker</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg: #0f0f11;
+      --surface: #1a1a1f;
+      --border: #2e2e36;
+      --accent: #7c6ef0;
+      --text: #f0f0f5;
+      --muted: #7a7a8c;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 15px;
+      line-height: 1.7;
+      padding: 60px 20px;
+    }
+
+    .wrapper {
+      max-width: 680px;
+      margin: 0 auto;
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 48px;
+    }
+
+    .logo-icon {
+      width: 42px;
+      height: 42px;
+      background: var(--accent);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .logo-icon svg { color: #fff; }
+
+    .logo-text {
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: -0.3px;
+    }
+
+    .logo-text span {
+      color: var(--muted);
+      font-weight: 400;
+      font-size: 14px;
+      display: block;
+      margin-top: 1px;
+    }
+
+    h1 {
+      font-size: 30px;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+      margin-bottom: 8px;
+    }
+
+    .updated {
+      color: var(--muted);
+      font-size: 13px;
+      margin-bottom: 40px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 28px 32px;
+      margin-bottom: 16px;
+    }
+
+    .card h2 {
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      margin-bottom: 12px;
+    }
+
+    .card p {
+      color: #c8c8d8;
+      font-size: 14.5px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(124, 110, 240, 0.15);
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 3px 10px;
+      border-radius: 20px;
+      border: 1px solid rgba(124, 110, 240, 0.3);
+      margin-bottom: 20px;
+    }
+
+    footer {
+      margin-top: 48px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 13px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    footer a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrapper">
+
+    <header>
+      <div class="logo-icon">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+          <rect x="3" y="3" width="7" height="7" rx="1.5" stroke="currentColor" stroke-width="2"/>
+          <rect x="14" y="3" width="7" height="7" rx="1.5" stroke="currentColor" stroke-width="2"/>
+          <rect x="3" y="14" width="7" height="7" rx="1.5" stroke="currentColor" stroke-width="2"/>
+          <rect x="5" y="5" width="3" height="3" fill="currentColor"/>
+          <rect x="16" y="5" width="3" height="3" fill="currentColor"/>
+          <rect x="5" y="16" width="3" height="3" fill="currentColor"/>
+          <rect x="14" y="14" width="3" height="3" fill="currentColor" rx="0.5"/>
+          <rect x="18" y="14" width="3" height="3" fill="currentColor" rx="0.5"/>
+          <rect x="14" y="18" width="3" height="3" fill="currentColor" rx="0.5"/>
+          <rect x="18" y="18" width="3" height="3" fill="currentColor" rx="0.5"/>
+        </svg>
+      </div>
+      <div class="logo-text">
+        QR Maker
+        <span>Chrome Extension</span>
+      </div>
+    </header>
+
+    <div class="badge">Privacy Policy</div>
+    <h1>We don't collect<br/>anything. Ever.</h1>
+    <p class="updated">Last updated: May 25, 2025</p>
+
+    <div class="card">
+      <h2>No Data Collection</h2>
+      <p>QR Maker does not collect, store, transmit, or share any personal data, browsing history, URLs, or any other information. Everything happens locally in your browser.</p>
+    </div>
+
+    <div class="card">
+      <h2>How It Works</h2>
+      <p>When you open the extension, it reads the URL of your active tab solely to pre-fill the input field for your convenience. This URL never leaves your device — the QR code is generated entirely on-device using a bundled library with no network requests.</p>
+    </div>
+
+    <div class="card">
+      <h2>Permissions</h2>
+      <p>The extension requests the <strong>activeTab</strong> permission only to read the current tab's URL. It does not access any other tabs, your browsing history, cookies, or any other browser data.</p>
+    </div>
+
+    <div class="card">
+      <h2>Third Parties</h2>
+      <p>QR Maker uses no third-party services, analytics, tracking scripts, or external APIs. There are zero outbound network requests made by this extension.</p>
+    </div>
+
+    <div class="card">
+      <h2>Contact</h2>
+      <p>If you have any questions about this privacy policy, feel free to open an issue on the <a href="https://github.com/obsdnx/qr-maker" style="color:#7c6ef0;text-decoration:none;">GitHub repository</a>.</p>
+    </div>
+
+    <footer>
+      <span>© 2025 QR Maker</span>
+      <a href="https://github.com/obsdnx/qr-maker">github.com/obsdnx/qr-maker</a>
+    </footer>
+
+  </div>
+</body>
+</html>
